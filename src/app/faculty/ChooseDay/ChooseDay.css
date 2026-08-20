@@ -1,0 +1,167 @@
+/* General Body Styles */
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+  background-color: #0D1A26;
+  color: white;
+}
+
+/* App Container */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+/* Card Styles */
+.card-wrapper {
+  width: 100%;
+  max-width: 42rem; /* 672px */
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.card {
+  background-color: #1C2B3A;
+  padding: 2rem;
+  border-radius: 1rem; /* 16px */
+  border: 1px solid #4A5568; /* border-gray-700 */
+  box-shadow: 0 25px 50px -12px rgba(6, 182, 212, 0.1); /* shadow-2xl shadow-cyan-500/10 */
+}
+
+@media (min-width: 768px) {
+  .card {
+    padding: 3rem;
+  }
+}
+
+.card-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.card-title {
+  font-size: 2.25rem; /* 36px */
+  line-height: 2.5rem; /* 40px */
+  font-weight: 700;
+  background-image: linear-gradient(to right, #22D3EE, #3B82F6);
+  color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+@media (min-width: 768px) {
+  .card-title {
+    font-size: 3rem; /* 48px */
+    line-height: 1;
+  }
+}
+
+/* Form Styles */
+.form > * + * {
+  margin-top: 2rem;
+}
+
+.form-group {
+  width: 100%;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 500;
+  color: #D1D5DB; /* text-gray-300 */
+}
+
+/* Custom Select Styles */
+.select-container {
+  position: relative;
+}
+
+.custom-select {
+  display: block;
+  width: 100%;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  color: white;
+  background-color: #4A5568; /* bg-gray-700 */
+  border: 1px solid #6B7280; /* border-gray-600 */
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+}
+
+.custom-select:focus {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+  --tw-ring-color: #22D3EE; /* ring-cyan-500 */
+  box-shadow: 0 0 0 2px var(--tw-ring-color);
+  border-color: #22D3EE;
+}
+
+.custom-select option {
+  background-color: #374151; /* bg-gray-800 */
+  color: white;
+}
+
+.select-arrow {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+  pointer-events: none;
+}
+
+.select-arrow svg {
+  width: 1.25rem; /* w-5 */
+  height: 1.25rem; /* h-5 */
+  color: #9CA3AF; /* text-gray-400 */
+}
+
+
+/* Submit Button Styles */
+.submit-button-container {
+  padding-top: 1rem;
+}
+
+.submit-button {
+  width: 100%;
+  color: white;
+  font-weight: 700;
+  padding: 0.75rem 1rem;
+  border: none;
+  border-radius: 0.5rem;
+  background-image: linear-gradient(to right, #06B6D4, #2563EB);
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+}
+
+.submit-button:hover:not(:disabled) {
+  background-image: linear-gradient(to right, #0891B2, #1D4ED8);
+  transform: scale(1.05);
+}
+
+.submit-button:focus {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+  --tw-ring-offset-shadow: 0 0 0 2px #1C2B3A;
+  --tw-ring-shadow: 0 0 0 calc(2px + 2px) #06B6D4;
+  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), 0 0 #0000;
+}
+
+.submit-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  filter: saturate(0.5);
+}
