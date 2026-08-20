@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import Link from 'next/link';
 import {
   signInWithEmailAndPassword,
   createUserWithEmailAndPassword,
@@ -59,12 +60,12 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
 
   return (
     <div className="flex items-center justify-center w-full h-full relative">
-      <a
+      <Link
         href="/"
         className="absolute top-6 left-6 px-4 py-2 rounded-xl font-semibold text-slate-300 hover:text-white text-xs bg-slate-800/80 hover:bg-slate-700/90 border border-slate-700 backdrop-blur-md shadow-lg transition-all"
       >
         ← Back to Home
-      </a>
+      </Link>
       <div className="w-full max-w-md p-0.5 bg-gradient-to-br from-cyan-500/50 to-gray-800 rounded-2xl shadow-2xl">
         <div className="w-full h-full p-8 space-y-8 bg-[#1a202c] rounded-[14px]">
           <div className="text-center">

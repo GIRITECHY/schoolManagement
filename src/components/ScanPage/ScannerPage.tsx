@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState, useEffect, useCallback } from "react";
+import Link from "next/link";
 import LeftPanel from "./LeftPanel";
 import CameraScanner from "./CameraScanner";
 import TopRightDatePicker from "./TopRightDatePicker";
@@ -206,12 +207,12 @@ const ScannerPage: React.FC<ScannerPageProps> = ({ onLogout, studentData }) => {
     <main className="relative flex flex-col lg:flex-row w-screen min-h-screen bg-slate-950 text-white overflow-x-hidden">
       {/* Top Action Bar */}
       <div className="absolute top-6 left-6 z-20 flex items-center gap-3">
-        <a
+        <Link
           href="/"
           className="px-4 py-2 rounded-xl font-semibold text-slate-300 hover:text-white text-xs bg-slate-800/80 hover:bg-slate-700/90 border border-slate-700 backdrop-blur-md shadow-lg transition-all"
         >
           ← Home
-        </a>
+        </Link>
         <button
           type="button"
           onClick={onLogout}
